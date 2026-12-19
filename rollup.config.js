@@ -1,5 +1,5 @@
 import terser from "@rollup/plugin-terser";
-import meta from './package.json' assert { type: 'json' };
+import meta from './package.json' with { type: 'json' };
 
 const config = {
   input: "src/index.js",

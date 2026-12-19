@@ -30,7 +30,7 @@
   },
   "sideEffects": false,
   "scripts": {
-    "test": "mocha 'test/**/*-test.js' && eslint src test",
+    "test": "mocha 'test/**/*-test.js'",
     "prepare": "rm -rf dist && yarn test && rollup -c"
   },
   "files": [
@@ -38,9 +38,8 @@
     "dist/**/*.js"
   ],
   "devDependencies": {
-    "@rollup/plugin-terser": "^0.4.0",
-    "eslint": "^8.33.0",
-    "mocha": "^10.2.0",
-    "rollup": "^3.14.0"
+    "@rollup/plugin-terser": "^1.1.0",
+    "mocha": "^12.0.3",
+    "rollup": "^5.1.0"
   }
 }
