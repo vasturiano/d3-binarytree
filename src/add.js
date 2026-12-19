@@ -47,7 +47,10 @@ export function addAll(data) {
 
   // Compute the points and their extent.
   for (let i = 0, x; i < n; ++i) {
-    if (isNaN(x = +this._x.call(null, data[i]))) continue;
+    if (isNaN(x = +this._x.call(null, data[i]))) {
+      xz[i] = NaN;
+      continue;
+    }
     xz[i] = x;
     if (x < x0) x0 = x;
     if (x > x1) x1 = x;
